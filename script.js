@@ -62,8 +62,8 @@ const CONFIG = {
   musikJudul: "klik untuk nyalain musik",
 
   // ---- SURAT CINTA ----
-  surat: "Halo, sayang.\n\nAku nulis ini di hari ulang tahunmu, dan jujur susah nyari kata yang cukup buat gambarin gimana bersyukurnya aku ada kamu di hidupku.\n\nMakasih udah sabar sama aku, udah jadi tempat pulang paling nyaman, dan udah tetap milih aku di hari-hari yang nggak selalu gampang.\n\nSelamat ulang tahun. Semoga tahun ini kamu makin bahagia, makin disayang, dan makin yakin kalau kamu itu berharga banget — buat aku, dan buat siapa aja yang kenal kamu.",
-  tandaTangan: "— dari aku, yang sayang kamu",
+  surat: "Mass nulis ini udah lama bangett dari sebelum ade sayanggg ulangg tahunn soalnya kan kita nda bisa ketemu kann jadi mas buatin iniii maaf kalo masih banyak kurangnnya.\n\nnMakasih udah sabar sama mas, udah jadi tempat pulang paling nyaman, dan udahh nerima akuu apa adanyaa yang banyak kekurang ini.\n\nnSelamat ulang tahun adeee sayanggg.Semoga tahun ini adee sayangg lebihh Bahagia dilancarakan rezekinya selalu dikeliling samaa orangg orang baik, lebihh baik darii yang sebelumnya.\n\nSemoga adee saayngg diberikan umur yang Panjang juga Kesehatan sama tambah semuaanyaa yang terbaik buat sayangg, maaf yahh sayangg baruu bisa ngasihh ini doang ndaa mewah buat ade sayangg maaf sayangg besok kaloo udah di solo mas pengen ngerayain buat adee sayanggg.\n\nMakasihh adee sayangg udahh baca long text yang ndaa long sihh tapii ini mas kerjaain di sela sela pas kegiatan magang semogaa sukaa yahh :)",
+  tandaTangan: "— from qiaboyfie",
 
   // ---- PENUTUP ----
   pesanPenutup: "Selamat ulang tahun, <strong>adee sayangg</strong>. Makasih udah selalu jadi diri sendiri, selalu bisa membuat mas bangga seneng, bahagia, makasihh udahh jadi pacar mas yang baiikk. I LOVEE YOUU ADEE SAYANGG 💖💖.",
